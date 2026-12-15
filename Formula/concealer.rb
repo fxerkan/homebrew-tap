@@ -9,8 +9,8 @@
 class Concealer < Formula
   desc "Local-only, single-file secret manager over SOPS + age (CLI · Web UI · MCP)"
   homepage "https://github.com/fxerkan/concealer"
-  url "https://github.com/fxerkan/concealer/archive/refs/tags/v1.2.2.tar.gz"
-  sha256 "c73b964768d60a2d2acaaa6096e257d7b9aa4ee09249663ba29548dba0ac95f7"
+  url "https://github.com/fxerkan/concealer/archive/refs/tags/v1.2.3.tar.gz"
+  sha256 "6b9d4f33a495221975f52a405f2c8bc88d89b1f4ecf23cfcd07917d1d0c5ddd3"
   license "MIT"
 
   # Bundle sops/age/expect so users don't have to install them separately.
